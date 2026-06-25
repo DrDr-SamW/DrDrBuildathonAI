@@ -1,0 +1,606 @@
+================================================================================
+FIT FOR THE FUTURE: THE NHS 10-YEAR HEALTH PLAN FOR ENGLAND
+A COMPREHENSIVE, DEDUPLICATED REFERENCE DOCUMENT
+================================================================================
+
+Compiled from primary and secondary sources including GOV.UK / Department of
+Health and Social Care, NHS England, the House of Commons Library, NHS
+Confederation, NHS Providers, the King's Fund, the Health Foundation, the BMA,
+the BMJ Commission on the Future of the NHS, the WHO European Observatory, and
+the plan's own published Impact Statement (Jan 2026).
+
+Every section below is distinct — there is no repetition. This is an educational
+reference. For authoritative wording, always consult the source documents at
+gov.uk and england.nhs.uk.
+
+Last compiled: June 2026.
+
+
+================================================================================
+PART 1 — ORIGINS AND CONTEXT
+================================================================================
+
+1.1 WHAT THE PLAN IS
+--------------------
+"Fit for the Future: 10 Year Health Plan for England" is the UK government's
+strategy for the NHS in England, published on Thursday 3 July 2025 by the
+Department of Health and Social Care under Prime Minister Keir Starmer, Health
+and Social Care Secretary Wes Streeting, and Chancellor Rachel Reeves. It was
+launched at a neighbourhood health centre in Stratford, East London. The full
+document runs to roughly 168 pages and contains over 200 specific initiatives.
+It is part of the government's wider "Plan for Change" and its "health mission".
+
+1.2 WHY IT WAS COMMISSIONED — THE DARZI DIAGNOSIS
+-------------------------------------------------
+The plan follows the independent investigation of the NHS in England led by Lord
+Ara Darzi, published in 2024. The Darzi review concluded that the NHS was, in the
+government's framing, "broken": services stretched to breaking point, long waits,
+deteriorating outcomes relative to comparable countries, and management capability
+behind where it was in 2011. Darzi argued that incremental improvement would not
+be enough and that fundamental reform was required. Public satisfaction with the
+NHS, measured by the British Social Attitudes survey (Nuffield Trust), had fallen
+to record lows. The government argued the NHS's founding principles — taxpayer-
+funded, free at the point of need — were under threat without reform.
+
+1.3 HOW IT WAS DEVELOPED — "CHANGE NHS"
+---------------------------------------
+The plan was co-developed through "Change NHS", launched on 21 October 2024 and
+described as the biggest public engagement exercise in NHS history. It gathered
+more than 250,000 contributions from patients, the public, health and care staff,
+system leaders and organisations. Three NHS Confederation staff and more than 70
+of its members sat on the plan's working groups. The Health and Social Care
+Secretary first announced the intention to produce a ten-year plan in September
+2024, immediately after the Darzi review.
+
+1.4 RELATIONSHIP TO EARLIER PLANS
+---------------------------------
+The 2025 plan is the successor to the NHS Long Term Plan (January 2019), which
+shared several ambitions (more community care, prevention, digital) but was
+heavily disrupted by the COVID-19 pandemic. Commentators including the King's Fund
+note that much in the new plan "feels familiar" — echoing NHS reform rhetoric of
+the past 25 years. A notable structural difference: where older plans devoted
+whole chapters to individual disease areas (e.g. cancer), the 2025 plan instead
+describes how its three strategic shifts will change care across many conditions,
+with detailed disease-specific strategies (e.g. a cancer plan) to follow
+separately.
+
+
+================================================================================
+PART 2 — THE THREE SHIFTS (THE BACKBONE OF THE PLAN)
+================================================================================
+
+The plan is structured around three "radical shifts" in how care is delivered:
+
+  (1) Hospital to community
+  (2) Analogue to digital
+  (3) Sickness to prevention
+
+These are supported by cross-cutting sections on the operating model and
+structures, the workforce, finance, and care quality. The government's stated
+overarching goal is to halve the gap in healthy life expectancy between the
+richest and poorest regions while increasing it for everyone, and to raise "the
+healthiest generation of children ever". The plan explicitly links a healthier
+population to the government's economic growth mission, since ill health drives
+worklessness and economic inactivity.
+
+
+================================================================================
+PART 3 — SHIFT ONE: HOSPITAL TO COMMUNITY
+================================================================================
+
+3.1 THE CORE ARGUMENT
+---------------------
+The plan argues the NHS is "hospital-centric, detached from communities and
+organises its care into multiple, fragmented silos". The remedy is to move the
+centre of gravity of care out of acute hospitals and into neighbourhoods, so
+hospitals can focus on world-class specialist care for those who truly need it.
+This is sometimes called the "left shift". Crucially, the plan commits that, over
+its course, the SHARE OF EXPENDITURE on hospital care will fall, with proportionally
+greater investment in out-of-hospital care — and it pledges to begin delivering
+this resource shift within the next three to four years.
+
+3.2 THE NEIGHBOURHOOD HEALTH SERVICE
+------------------------------------
+The flagship reform is a new Neighbourhood Health Service. Its design principles:
+care should happen as locally as possible — digitally by default, in or near the
+home where possible, and in a neighbourhood health centre when needed, with
+hospital care reserved for those who require it.
+
+Neighbourhood Health Centres (NHCs) will be established in every community,
+starting where healthy life expectancy is lowest. Each NHC is conceived as a
+"one-stop shop": open at least 12 hours a day, six days a week, housing GPs,
+nurses, pharmacists, and a wide multidisciplinary team. Beyond clinical staff,
+NHCs are intended to offer wider support such as debt advice, employment support,
+stop-smoking and weight-management services — reflecting the "wider determinants
+of health".
+
+3.3 NEIGHBOURHOOD GEOGRAPHY AND TEAMS
+-------------------------------------
+Per the plan's January 2026 Impact Statement, neighbourhoods are expected to cover
+populations of around 50,000 people. Services that need a larger footprint (for
+example end-of-life care) will be organised over populations of 250,000 or more.
+Multidisciplinary teams (MDTs) will be organised around groups of patients with
+similar needs, taking a more holistic, proactive view rather than reacting to
+crises. Community Health Workers and a renewed role for the voluntary sector
+feature in the model.
+
+3.4 GENERAL PRACTICE AND ACCESS
+-------------------------------
+Key commitments:
+  - End the "8am scramble" for GP appointments by training thousands more GPs and
+    building online advice and digital telephony into the NHS App; people who need
+    one will be able to get a same-day GP appointment.
+  - Two new GP contracts, with rollout from 2026, to encourage GPs to work over
+    larger geographies and to lead new neighbourhood providers. These create
+    "single neighbourhood providers" and "multi-neighbourhood providers".
+  - A return to the "family doctor" model and improved continuity of care.
+  - An expanded clinical role for community pharmacy in managing long-term
+    conditions.
+  - More NHS dentists and better dental access for children — including "golden
+    handcuffs" (tie-in incentives) for newly qualified dentists to work in the NHS
+    for a minimum period.
+
+3.5 PERSONALISED CARE
+---------------------
+  - By 2027, 95% of people with complex needs will have an agreed care plan.
+  - Personal Health Budgets (PHBs): at least double the number offered by 2028/29;
+    offer one million people a PHB by 2030; make it a universal offer for all who
+    would benefit by 2035.
+  - 24/7 mental health support access via the neighbourhood model.
+
+3.6 MOVING CARE OUT OF HOSPITAL
+-------------------------------
+  - Outpatient redesign so that, by 2035, much outpatient activity happens outside
+    hospital. Tools include Patient-Initiated Follow-Up (PIFU) as a standard
+    approach by 2026, and embedding "advice and guidance" across many more
+    specialties over ten years to reduce the need for patients to travel.
+  - Hospital-at-home / virtual wards: expand "hospital at home" functions by 2028,
+    using home monitoring and wearables as standard.
+  - Continuous monitoring to enable proactive management — clinicians reaching out
+    at the first signs of deterioration to prevent emergency admissions.
+  - Reducing urgent and emergency care pressure: expanding same-day emergency care,
+    co-located urgent treatment centres, virtual wards, NHS 111, and population
+    health data to cut unnecessary attendances. A "My NHS GP" tool in the NHS App
+    (by 2028) will guide patients to the right care and reduce A&E attendances.
+
+
+================================================================================
+PART 4 — SHIFT TWO: ANALOGUE TO DIGITAL
+================================================================================
+
+4.1 THE VISION
+--------------
+The plan aims to "transform the NHS from being a bricks-and-mortar service to a
+digitally led one", where patients can access care online and offline 24 hours a
+day, 365 days a year. The government's framing: using the NHS should become "as
+easy and convenient as doing your banking or shopping online".
+
+4.2 THE NHS APP AS THE "FRONT DOOR"
+-----------------------------------
+By 2028 the NHS App is to become the full "front door" to the entire NHS — a
+"doctor in your pocket". Planned functions include:
+  - Booking and scheduling appointments with a choice of provider, and rating the
+    experience.
+  - Receiving non-urgent advice through an AI-powered assistant.
+  - Booking tests and, where clinically appropriate, self-referring to local tests
+    and services.
+  - Viewing the health record and the Single Patient Record.
+  - Managing medicines and repeat prescriptions; booking vaccines.
+  - Remote consultations.
+  - Drafting and viewing care plans.
+
+Named App features trailed in the plan include: "My Specialist" (book directly
+into tests / manage referrals), "My Consult" (remote consultations), "My Care"
+(manage long-term conditions), "My Children" (manage children's healthcare — a
+21st-century replacement for the paper "red book"), and "My Carer" (coordinate
+care for a relative). The government estimated that digital appointment booking
+alone would save the NHS around £200 million over three years.
+
+4.3 THE SINGLE PATIENT RECORD (SPR)
+-----------------------------------
+A new Single Patient Record — described as a "patient passport" — will give
+patients and their whole care team a unified, real-time view of health information
+across all settings, ending the need to repeat one's medical history. Rollout
+begins in maternity, and by 2028 the SPR will be integrated with the NHS App.
+Anyone with an NHS number will be able to access their data. New primary
+legislation (an NHS Modernisation / data access measure) is required to enable
+patient access to the record, with appropriate safeguards, investment and
+information governance.
+
+4.4 THE FIVE TECHNOLOGY "BIG BETS"
+----------------------------------
+The plan identifies five technological levers ("big bets"):
+
+  (1) DATA — including a new Health Data Research Service, in partnership with the
+      Wellcome Trust, backed by up to £600 million of joint investment; and the
+      Federated Data Platform underpinning interoperability.
+  (2) AI — a national scheme to procure "Ambient AI" scribes to cut clinical
+      admin and "release time to care"; AI for diagnostics, patient safety
+      detection, and operational automation; single sign-on for staff; an NHS AI
+      strategic roadmap with ethical/governance frameworks; and an AI upskilling
+      programme for the workforce. Ambition: make the NHS "the most AI-enabled
+      health system in the world".
+  (3) GENOMICS — see Part 5.5.
+  (4) WEARABLES — standard in preventative, chronic and post-acute care by 2035,
+      with devices provided free in areas of highest health need and deprivation;
+      data connected to the NHS App and SPR. Remote monitoring to become standard
+      for cardiovascular disease by 2028.
+  (5) ROBOTICS — expanded surgical robot adoption from 2026 in line with NICE
+      guidance; national registries for robotic surgery data; telesurgery networks
+      from 2029.
+
+4.5 INNOVATION INFRASTRUCTURE
+-----------------------------
+  - "HealthStore": a platform for patients to access approved digital tools and
+    digital therapeutics to manage or treat conditions.
+  - "Innovator Passports" to speed adoption of proven innovations across the NHS.
+  - A reviewed regulatory framework (with the MHRA) for medical devices including
+    AI software, aiming to make the UK the fastest and safest place to regulate AI
+    in healthcare, with a new framework published in 2026.
+  - New "Global Institutes" as centres of research excellence, and "Regional Health
+    Innovation Zones" giving local systems freedoms to experiment and generate
+    evidence.
+
+
+================================================================================
+PART 5 — SHIFT THREE: SICKNESS TO PREVENTION
+================================================================================
+
+5.1 THE RATIONALE
+-----------------
+The plan notes people are living longer in ill health, the healthy-life-expectancy
+gap between rich and poor is widening, and nearly one in five children leave
+primary school with obesity. Per the Impact Statement, over one in five deaths in
+England and Wales in 2022 were avoidable, around two-thirds of those preventable —
+driven by obesity, smoking, physical inactivity and alcohol. Prevention is
+"delivered by default" through neighbourhood services.
+
+5.2 TOBACCO AND VAPES
+---------------------
+The plan delivers the Tobacco and Vapes Bill, creating a "smoke-free generation":
+children turning 16 in 2025 or younger can never legally be sold tobacco. The
+government estimated the benefit at around £6.6 billion in NHS savings. With
+regular vaping among 11–15-year-olds having doubled in five years, the plan also
+halts advertising and sponsorship of vapes and other nicotine products and
+introduces deterrents to youth vaping. Hospitals will provide quit-smoking support
+as routine care, especially before surgery.
+
+5.3 OBESITY AND FOOD
+--------------------
+  - Restrictions on junk food advertising aimed at children; updated school food
+    standards.
+  - A new "healthy food standard" with mandatory reporting and sales targets for
+    healthier food.
+  - The NHS Digital Weight Management Programme extended to 125,000 more people.
+  - Wider access to weight-loss medications (e.g. GLP-1 agonists), increasingly in
+    the community, on a "pay-by-impact" basis — rewarding outcomes such as fewer
+    strokes, heart attacks and cancer diagnoses, not just weight lost.
+
+5.4 ALCOHOL, AIR QUALITY AND OTHER MEASURES
+-------------------------------------------
+  - Alcoholic drinks to display consistent nutritional information and health
+    warnings. (Critics, including the BMJ, note action on alcohol is relatively
+    weak.)
+  - Restrictions on high-caffeine energy-drink sales to minors.
+  - Commitments on air pollution: decarbonising transport, clean technologies,
+    active travel.
+
+5.5 GENOMICS AND PREDICTIVE, PRE-EMPTIVE CARE
+---------------------------------------------
+  - A new Genomics Population Health Service, targeted for 2030.
+  - A study this year sequencing the genomes of 150,000 adults to test genomics in
+    routine preventive care.
+  - "Our Future Health" expanded to be the world's largest longitudinal health
+    research cohort and clinical trials resource.
+  - Universal newborn genomic testing and population-based polygenic risk scoring,
+    for early identification of those at high risk of common diseases.
+  - A unified genomic record via the NHS Genomic Medicine Service, integrating
+    genomic and clinical data in near real time.
+  - "Genomics champions" trained in neighbourhoods to increase testing uptake.
+  - A globally unique set of studies on personalised prevention of obesity.
+
+5.6 SCREENING, VACCINATION AND INEQUALITIES
+-------------------------------------------
+  - Increase cancer screening uptake (detailed in a forthcoming cancer plan); goal
+    of eliminating cervical cancer by 2040 with expanded HPV vaccination for those
+    who missed it at school.
+  - Increase childhood immunisation rates and reduce inequalities by working with
+    local government, civil society and community groups to support vaccine trust.
+  - An HIV action plan addressing inequalities in prevention and prophylaxis,
+    particularly in Black African and Black Caribbean communities.
+  - Extended mental health outreach focused on narrowing mental health
+    inequalities.
+  - Charity partnerships to support people after a new diagnosis.
+
+
+================================================================================
+PART 6 — THE NEW OPERATING MODEL, STRUCTURES AND ACCOUNTABILITY
+================================================================================
+
+6.1 ABOLITION OF NHS ENGLAND
+----------------------------
+The plan confirms the abolition of NHS England as a standalone arm's-length body,
+merging its headquarters functions back into the Department of Health and Social
+Care, with a roughly 50% reduction in central headcount. The aim is to reduce
+duplication and concentrate accountability with ministers. Work had already begun:
+more than 200 NHS organisations are to be axed, and commissioning support units
+are also to be abolished.
+
+6.2 INTEGRATED CARE BOARDS AND PARTNERSHIPS
+-------------------------------------------
+  - ICBs become the "strategic commissioners" of local healthcare, focused on
+    population health outcomes and financial sustainability; their running costs
+    are cut substantially.
+  - Integrated Care Partnerships (ICPs) are to be abolished "to create clarity".
+  - Neighbourhood health plans will be drawn up locally by local government, the
+    NHS and partners, led by Health and Wellbeing Boards; ICBs aggregate these
+    into a population health improvement plan for their footprint.
+  - Wherever possible, ICBs are to become coterminous with strategic authorities
+    by 2035.
+
+6.3 PROVIDERS, FOUNDATION TRUSTS AND IHOs
+-----------------------------------------
+  - A renewed push for all NHS trusts to achieve foundation trust status, with the
+    best performers gaining more autonomy from central control and the ability to
+    reinvest financial surpluses.
+  - New Integrated Health Organisations (IHOs) — providers responsible for managing
+    the whole health budget for a local population — established through
+    contractual mechanisms rather than as a new statutory organisational form.
+  - Persistent poor-quality care to result in decommissioning or contract
+    termination.
+
+6.4 REGULATION AND DEVOLUTION
+-----------------------------
+  - The Care Quality Commission (CQC) to be reformed towards a more data-led
+    regulatory model, rapidly assembling expert inspection teams when concerns
+    arise. (The CQC was rebuilding its model after several critical reviews.)
+  - Devolution: a health duty on mayors and a role on ICBs; strategic authorities
+    able to become "prevention demonstrators", pooling budgets and reprofiling
+    public-service spend towards prevention — starting with Greater Manchester.
+  - A smaller, more agile national centre focused on strategic frameworks and
+    partnerships, with fewer national targets.
+
+6.5 IMPLEMENTATION MILESTONES TO DATE
+-------------------------------------
+  - 9 September 2025: government announced 43 areas to pilot neighbourhood health
+    services ("Millions of people to benefit from healthcare on their doorstep").
+  - A 10 Year Workforce Plan to follow (replacing the 2023 Long Term Workforce
+    Plan).
+  - The plan's own Impact Statement was published in January 2026.
+  - NHS Priorities / planning framework for 2026/27–2028/29 aligns operational
+    targets to the plan.
+
+
+================================================================================
+PART 7 — WORKFORCE
+================================================================================
+
+7.1 A DIFFERENT KIND OF WORKFORCE STRATEGY
+------------------------------------------
+The plan states the three shifts will be delivered "through the workforce".
+Strikingly, it accepts that by 2035 there will be FEWER staff than projected in the
+2023 Long Term Workforce Plan — but argues they will be better treated, better
+trained, more motivated and with more career scope. The intent is for the NHS to
+be not only the country's biggest employer but its best.
+
+7.2 KEY WORKFORCE COMMITMENTS
+-----------------------------
+  - A personalised career-coaching and development plan for every member of staff.
+  - 1,000 new specialty training posts over three years.
+  - Reduce reliance on international recruitment to under 10% by 2035 (it is
+    currently far higher — above 50% for newly registering doctors).
+  - New minimum standards for "modern employment" and staff wellbeing.
+  - Acceleration of the Messenger Review recommendations on leadership and culture.
+  - New freedoms for leaders/managers to reward high performance and act on
+    underperformance, including through pay.
+  - Expanded scope of practice and new multidisciplinary roles, with task-based
+    training, under GMC/NMC oversight; support for doctors to move into the
+    specialist grade.
+  - A commitment to refresh the workforce plan every two years (biennial reviews).
+
+
+================================================================================
+PART 8 — FINANCE AND PAYMENT REFORM
+================================================================================
+
+8.1 THE FINANCIAL ENVELOPE
+--------------------------
+The plan is funded within the Spring 2025 Spending Review settlement: a £29 billion
+real-terms increase in day-to-day NHS spending over three years. However,
+day-to-day health spending grows about 2.8% a year in real terms (2025/26 to
+2028/29) — below the historic average of ~3.7% and far below the ~6.8% of the
+2000s. Capital investment grows by only about 1% a year. This tight settlement is
+the central tension cited by virtually every analyst.
+
+8.2 PAYMENT AND INCENTIVE REFORM
+--------------------------------
+  - Dismantle block contracts (paid regardless of activity or quality), moving more
+    providers onto activity-based payment, with bonuses for high-quality care and
+    money withheld for poor-quality care.
+  - Move from national tariffs based on AVERAGE costs to tariffs based on BEST
+    clinical practice.
+  - Test "Year of Care Payments" (YCPs) — a capitated budget per patient per year
+    rather than fee-per-service — from 2026/27 in a small number of "pioneer"
+    systems, to drive the hospital-to-community shift.
+  - Distribute NHS funding more equally and in line with health need, targeting
+    extra funding to areas of disproportionate economic and health challenge.
+  - Multi-year allocations for revenue and capital; organisations to produce
+    5-year plans and reserve at least 3% of annual spend for service transformation.
+  - A new patient choice charter; funding flows made more sensitive to patient
+    choice, voice and feedback; the National Contract Value Review extended into
+    neighbourhood/out-of-hospital settings by 2026.
+  - Longer term, "money follows the patient" through their lifetime, rewarding
+    providers for improving individual outcomes.
+  - Capital: a new public–private partnership (PPP) framework for NHCs (business
+    case ahead of the autumn budget); exploring access to low-risk pension capital.
+
+
+================================================================================
+PART 9 — STAKEHOLDER REACTION AND INDEPENDENT ANALYSIS
+================================================================================
+
+9.1 GENERAL RECEPTION
+---------------------
+Think tanks and representative bodies broadly welcomed the DIRECTION (the three
+shifts) but consistently asked: why will this plan succeed where similar past plans
+failed, and how will it be delivered on the resources available? Matthew Taylor
+(NHS Confederation) called moving care into the community "a vital step" and said
+members were eager to turn the vision into lasting change, while stressing
+investment in digital and estates.
+
+9.2 THE KING'S FUND
+-------------------
+The King's Fund (Chief Executive Sarah Woolnough) judged the overarching vision
+"the right one" but flagged a recurring theme: far more detail on WHAT will be
+different than on HOW it will be delivered. Specific critiques:
+  - Social care: the plan barely addresses the health/social care interface,
+    leaving it largely to the Casey Commission (reporting 2028); it mentions
+    reforming the Better Care Fund from next year but with no detail, and is silent
+    on NHS Continuing Healthcare. "Health care cannot be fixed without also fixing
+    social care."
+  - Finance: there is "far more detail on what the NHS is expected to do within its
+    budget than indications of what it will stop doing"; repeats past unrealised
+    commitments to cut deficits without compromising services.
+  - Co-production: still "doing to rather than doing with" communities.
+  - Foundation trust freedoms sit in tension with the ambition for collaboration.
+  - Recommends: review constitutional targets and be honest about trade-offs;
+    measure the shifts with a small set of outcomes (including inequalities and
+    patient experience); a long-term target to cut acute's share of spend to under
+    50%; a transparent definition of "prevention spend" and a target to raise it by
+    at least 1% of budget each year.
+  - On management (Nov 2025): Darzi found NHS management capability behind 2011
+    levels; delivery needs investment in managers and middle management, not
+    denigration of them. Micromanagement from the centre has historically failed.
+  - On workforce (Dec 2025): most staff who will deliver the reforms already work
+    in the system, so retention, wellbeing, and using the existing workforce well
+    matter more than ever; cutting immigration risks worsening shortages unless
+    offset by domestic recruitment and productivity.
+
+9.3 THE HEALTH FOUNDATION AND THE BMJ COMMISSION
+------------------------------------------------
+In September 2025 the Health Foundation and the BMJ Commission on the Future of the
+NHS published separate analyses reaching similar conclusions: they welcomed the
+broad vision but noted a lack of detail on delivery and limited resources. Both
+stressed that improving POPULATION HEALTH depends on a cross-government approach to
+the structural determinants of health — not the NHS alone — and on continuing to
+engage patients, public and workforce through implementation. The Health Foundation
+had earlier set out what a Labour 10-year plan "should look like" (Alderwick et al).
+
+9.4 THE BMA
+-----------
+The BMA acknowledged positive elements (staff wellbeing standards, specialist-grade
+support, steps on obesity and alcohol, clinical negligence reform) but was broadly
+critical, arguing these did not outweigh "deep-seated problems" — chiefly the gap
+between ambition and the funding/workforce realities.
+
+9.5 THE BMJ EDITORIAL CRITIQUE
+------------------------------
+A BMJ analysis argued the ICS reorganisation is part of a recurring cycle of NHS
+"redisorganisation" with weak evidence it helps, and that the changes signal a
+return to a sharper purchaser–provider split, away from the collaborative ICS model
+of just a few years earlier. It noted most of the document concerns the NHS rather
+than the wider determinants, and that "improving the NHS… will not be enough to
+improve the nation's health."
+
+
+================================================================================
+PART 10 — KEY DATES, TARGETS AND NUMBERS (QUICK REFERENCE)
+================================================================================
+
+  2024 (Sep)  Darzi review published; 10-year plan announced.
+  2024 (Oct)  "Change NHS" engagement launched (250,000+ contributions).
+  2025 (Jul)  Plan published (3 July). Tobacco & Vapes Bill delivered.
+  2025        Genome sequencing study of 150,000 adults begins.
+  2025 (Sep)  43 neighbourhood health service pilot areas announced.
+  2026        New GP contracts (single/multi-neighbourhood providers) rollout
+              begins; PIFU standard; surgical robot expansion begins; YCP pioneers
+              start (2026/27); medical-device/AI regulatory framework published;
+              National Contract Value Review extended to out-of-hospital settings.
+  2027        95% of people with complex needs to have an agreed care plan.
+  2028        NHS App becomes the full "front door"; SPR integrated with the App;
+              "My NHS GP" tool live; remote monitoring standard for CVD; expanded
+              hospital-at-home.
+  2028/29     PHBs at least doubled.
+  2029        Telesurgery networks begin.
+  2030        One million people offered a PHB; Genomics Population Health Service.
+  2035        Wearables standard across preventative/chronic/post-acute care;
+              international recruitment below 10%; PHB a universal offer; ICBs
+              coterminous with strategic authorities where possible.
+  2040        Goal: eliminate cervical cancer.
+
+  Financial:  £29bn real-terms day-to-day increase over 3 years; ~2.8% annual
+              real-terms revenue growth; ~1% annual capital growth; up to £600m
+              joint Health Data Research Service investment; ~£6.6bn estimated NHS
+              savings from the smokefree generation; ~£200m App booking savings;
+              ≥3% of annual spend reserved for transformation; 50% cut to central
+              NHSE/DHSC headcount.
+
+  Scale:      ~168 pages; 200+ initiatives; neighbourhoods of ~50,000 (larger
+              services ~250,000+).
+
+
+================================================================================
+PART 11 — CROSS-CUTTING THEMES AND OPEN QUESTIONS
+================================================================================
+
+11.1 RECURRING THEMES
+---------------------
+  - Power shifting "out to places, providers and patients", away from Whitehall.
+  - Prevention "by default", anticipatory care that acts "before a disease happens".
+  - The NHS as an engine of economic growth and of the life sciences sector
+    (clinical trials, genomics, med-tech).
+  - Tackling health inequalities and the "class divide" in health, with funding and
+    NHCs targeted first at the most deprived communities.
+  - Technology framed as making services "more human" by freeing clinician time.
+
+11.2 THE BIGGEST OPEN QUESTIONS (CONSENSUS ACROSS ANALYSTS)
+-----------------------------------------------------------
+  1. Delivery vs. ambition: the plan is rich on destination, thin on route — how,
+     and by when, will patients feel the difference?
+  2. Money: can a ~2.8% revenue / ~1% capital settlement fund a transformation of
+     this scale, especially the capital-hungry NHC estate?
+  3. Workforce: can the shifts be delivered with fewer-than-projected staff,
+     reduced international recruitment, and an existing workforce under strain?
+  4. Social care: can health be fixed while social care reform waits until 2028?
+  5. The community shift: every previous attempt to move money and power from acute
+     to community has stalled on financial architecture, misaligned metrics, and
+     short-term ROI thinking (King's Fund, "Making care closer to home a reality").
+  6. Reorganisation risk: will abolishing NHSE and reshaping ICBs absorb the
+     leadership bandwidth needed for delivery?
+  7. Digital exclusion: will an App-first model leave some patients behind, and are
+     staff (not just patients) supported to adopt the technology?
+  8. Prevention funding: without a protected, defined prevention budget, will the
+     prevention shift be crowded out by acute pressures?
+
+
+================================================================================
+PART 12 — GLOSSARY
+================================================================================
+
+  Ambient AI / AI scribe — software that listens to a consultation and drafts the
+    clinical note automatically.
+  Block contract — a provider paid a fixed sum for a broadly defined service,
+    irrespective of activity volume or quality.
+  Casey Commission — the independent commission on adult social care reform,
+    reporting in stages, final report due 2028.
+  Change NHS — the 2024 national engagement exercise that informed the plan.
+  CQC — Care Quality Commission, the regulator of health and care providers.
+  Darzi Review — Lord Darzi's 2024 independent investigation of the NHS in England.
+  Federated Data Platform — NHS data infrastructure enabling secure data sharing.
+  Foundation Trust — an NHS provider with greater autonomy and freedoms.
+  ICB — Integrated Care Board, the strategic commissioner for an area.
+  ICP — Integrated Care Partnership (to be abolished under the plan).
+  IHO — Integrated Health Organisation, a provider holding a whole-population
+    health budget via contract.
+  Left shift — shorthand for moving care from hospital to community.
+  NHC — Neighbourhood Health Centre.
+  PHB — Personal Health Budget.
+  PIFU — Patient-Initiated Follow-Up.
+  Polygenic risk score — a genomic estimate of an individual's disease risk.
+  SPR — Single Patient Record (the "patient passport").
+  Tobacco and Vapes Bill — legislation creating a smoke-free generation.
+  YCP — Year of Care Payment, a capitated annual budget per patient.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
